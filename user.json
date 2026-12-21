@@ -1,0 +1,16 @@
+{
+  id : 008,
+  name : "Aishi",
+  email : "aishi@gmail.com",
+  isActive : true,
+  "skills": [
+    "HTML",
+    "CSS",
+    "JavaScript"
+  ],
+  "address": {
+    "city": "Nagpur",
+    "state": "Maharashtra",
+    "zip": "440001"
+  }
+}

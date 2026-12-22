@@ -1,5 +1,5 @@
 {
-  "id" : 008,
+  "id" : 8,
   "name" : "Aishi",
   "email" : "aishi@gmail.com",
   "isActive" : true,
@@ -14,3 +14,6 @@
     "zip": "440001"
   }
 }
+
+
+numbers in JSON cannot have leading zeros.

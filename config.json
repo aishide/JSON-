@@ -1,0 +1,10 @@
+{
+  "appName": "MyApp",
+  "version": "1.0.0",
+  "debug": false,
+  "theme": {
+    "mode": "dark",
+    "primaryColor": "#4A90E2"
+  },
+  "maxUsers": 100
+}

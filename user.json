@@ -16,4 +16,8 @@
 }
 
 
-numbers in JSON cannot have leading zeros.
+
+
+{
+  "_comment": "numbers in JSON cannot have leading zeros."
+}

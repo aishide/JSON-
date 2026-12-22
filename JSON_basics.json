@@ -77,3 +77,7 @@ or null
 
 
 There is no normal comment options here 
+Another way is :
+{
+"_comment": "Your comment"
+}

@@ -1,0 +1,12 @@
+{
+  "status": "success",
+  "code": 200,
+  "message": "Data fetched successfully",
+  "data": {
+    "totalResults": 2,
+    "items": [
+      "Order #1001",
+      "Order #1002"
+    ]
+  }
+}

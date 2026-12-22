@@ -1,0 +1,8 @@
+{
+  "_comment": "General application settings",
+  "appName": "TaskFlow",
+  "autoSave": true,
+  "saveIntervalMinutes": 5,
+  "_themeNote": "Allowed values: light, dark, system",
+  "theme": "dark"
+}

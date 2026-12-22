@@ -1,8 +1,8 @@
 {
-  id : 008,
-  name : "Aishi",
-  email : "aishi@gmail.com",
-  isActive : true,
+  "id" : 008,
+  "name" : "Aishi",
+  "email" : "aishi@gmail.com",
+  "isActive" : true,
   "skills": [
     "HTML",
     "CSS",

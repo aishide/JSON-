@@ -7,4 +7,12 @@
       "completed": true,
       "priority": "high"
     },
+    {
+      "id": 2,
+      "title": "Build responsive navbar",
+      "completed": false,
+      "priority": "medium"
+    },
     
+
+

@@ -13,6 +13,11 @@
       "completed": false,
       "priority": "medium"
     },
-    
-
-
+    {
+      "id": 3,
+      "title": "Deploy to hosting",
+      "completed": false,
+      "priority": "low"
+    }
+  ]
+}

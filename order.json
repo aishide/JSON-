@@ -12,4 +12,11 @@
       "quantity": 1,
       "price": 1299
     },
-   
+    {
+      "productId": "P-204",
+      "name": "Laptop Sleeve",
+      "quantity": 2,
+      "price": 650
+    }
+  ],
+ 

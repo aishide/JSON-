@@ -5,4 +5,11 @@
     "name": "Aishi",
     "email": "aishi@example.com"
   },
- 
+  "items": [
+    {
+      "productId": "P-101",
+      "name": "USB-C Hub",
+      "quantity": 1,
+      "price": 1299
+    },
+   

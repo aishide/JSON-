@@ -1,1 +1,8 @@
-
+{
+  "orderId": "ORD-90421",
+  "date": "2026-12-24",
+  "customer": {
+    "name": "Aishi",
+    "email": "aishi@example.com"
+  },
+ 

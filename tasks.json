@@ -1,4 +1,10 @@
 {
   "project": "Portfolio Website",
   "tasks": [
-   
+    {
+      "id": 1,
+      "title": "Design homepage wireframe",
+      "completed": true,
+      "priority": "high"
+    },
+    

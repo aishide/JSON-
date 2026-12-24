@@ -19,4 +19,8 @@
       "price": 650
     }
   ],
- 
+  "totalAmount": 2599,
+  "currency": "INR",
+  "paymentStatus": "paid"
+}
+
